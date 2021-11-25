@@ -2,8 +2,7 @@ body {
     margin: 0px;
  }
 
-
-/* Menu code */
+ /* Menu code */
 .mainHeader{
     width: 100%;
     margin: 0;
@@ -26,6 +25,8 @@ nav>ul>svg {
     float: center;
     display: block;
 }
+
+
 
 /*Responsive code*/
 @media screen and (max-width: 600px) {
