@@ -17,7 +17,47 @@ nav.menu ul{
     list-style: none;
 }
 nav.menu ul li{
+    margin-left: 12px;
+    margin-right: 12px;
     display: inline-block;
+}
+nav.menu ul li>p{
+    font-size: 48;
+    font-family: 'Roboto', sans-serif;
+}
+
+main.container{
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    flex-basis: 100%;
+    flex-wrap:  wrap;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    background-color: crimson;
+}
+
+.item{
+    display: inline-block;
+    
+}
+
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+
+/*Responsive code*/
+@media screen and (max-width: 768) {
+    
+   
+
 }
 
 
