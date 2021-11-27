@@ -8,6 +8,7 @@ nav.menu{
     flex-direction: row;
     flex-basis: 100%;
     justify-content: space-between;
+    overflow: hidden;
     box-shadow: 0 1px 2px rgba(99, 99, 99, 0.3);
 
 }
@@ -25,7 +26,6 @@ nav.menu ul li>p{
     font-size: 48;
     font-family: 'Roboto', sans-serif;
 }
-
 main.container{
     height: 100vh;
     display: flex;
@@ -35,15 +35,27 @@ main.container{
     justify-content: center;
     align-content: center;
     align-items: center;
-    background-color: crimson;
+   
 }
-
 .item{
     display: inline-block;
-    
+    max-width: 480px;
 }
 
+#header {
+    font-family: 'Roboto', sans-serif;
+    font-size: 48pt;
+   
+}
 
+#divider {
+    border-top: 1px solid #9999;
+}
+
+#article {
+    font-size: 24pt;
+    font-family: 'Roboto', sans-serif;
+}
 
 footer {
     display: flex;
