@@ -1,7 +1,6 @@
 body {
- margin: 0;
- }
-
+    margin: 0;
+}
 nav.menu{
     height: 48px;
     display: flex;
@@ -10,7 +9,6 @@ nav.menu{
     justify-content: space-between;
     overflow: hidden;
     box-shadow: 0 1px 2px rgba(99, 99, 99, 0.3);
-
 }
 nav.menu ul{
     margin: 0;
@@ -26,37 +24,48 @@ nav.menu ul li>p{
     font-size: 48;
     font-family: 'Roboto', sans-serif;
 }
-main.container{
-    height: 100vh;
+.content{
     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main.container{
+    display: flex;
+    height: 100vh;
+    width: 75%;
     flex-direction: row;
-    flex-basis: 100%;
+    gap: 96px;
     flex-wrap:  wrap;
     justify-content: center;
     align-content: center;
     align-items: center;
-   
 }
 .item{
-    display: inline-block;
-    max-width: 480px;
-}
+    flex-basis: 25%;
 
+    display: inline-block;
+}
+main.container > .item:nth-child(2){
+    flex-grow: 2;
+    max-width: 768px;
+}
 #header {
     font-family: 'Roboto', sans-serif;
     font-size: 48pt;
-   
+    letter-spacing:4px
 }
-
 #divider {
     border-top: 1px solid #9999;
 }
-
 #article {
     font-size: 24pt;
     font-family: 'Roboto', sans-serif;
+    letter-spacing:2px
 }
-
+#readmore{
+    font-size: 12pt;
+    font-family: 'Roboto', sans-serif;
+}
 footer {
     display: flex;
     flex-direction: column;
