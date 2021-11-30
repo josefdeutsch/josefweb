@@ -1,10 +1,8 @@
 body {
     display: flex;
     flex-direction: column;
-    position: relative;
     min-height: 100vh;
     justify-content: space-between;
-    
     margin: 0;
 }
 nav.menu{
@@ -36,7 +34,6 @@ nav.menu ul li>p{
 }
     
 main.container{
-    background-color: blue;
     display: flex;
     flex-direction: row;
     gap: 96px;
@@ -52,7 +49,7 @@ main.container{
 }
 main.container > .item:nth-child(2){
     flex-grow: 2;
-    max-width: 768px;
+    max-width: 640px;
 
 }
 footer.container{
@@ -60,12 +57,11 @@ footer.container{
     justify-content: center;
     align-items: center;
     overflow: hidden;
-
 }
 
 #header {
     font-family: 'Roboto', sans-serif;
-    font-size: 48pt;
+    font-size: 36pt;
     letter-spacing:4px
 }
 #divider {
@@ -79,27 +75,30 @@ footer.container{
 #readmore{
     font-size: 12pt;
     font-family: 'Roboto', sans-serif;
+    align-self: flex-end;
 }
 footer.container {
     display: flex;
     justify-content: center;
-    align-content: center;
     align-items: center;
-    height: 96px;   
-    width: 100%;  
-       background-color: brown;
+    align-content: center;
+    flex-direction: row;
 }
 
-
-
 /*Responsive code*/
-@media screen and (max-width: 768) {
-    
-    main.container > .item:nth-child(1){
-       order: 2;
-    
+@media only screen and (max-width: 768px) {
+
+     main.container{
+        gap: 48px;
+        flex-basis: 50%;
     }
 
+    main.container > .item:nth-child(2){
+        order: 1;
+    }
+    main.container > .item:nth-child(1){
+        order: 2;
+    }
 }
 
 
