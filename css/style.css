@@ -4,6 +4,7 @@ body {
     position: relative;
     min-height: 100vh;
     justify-content: space-between;
+    
     margin: 0;
 }
 nav.menu{
@@ -12,7 +13,6 @@ nav.menu{
     flex-direction: row;
     flex-basis: 100%;
     justify-content: space-between;
-    overflow: hidden;
     box-shadow: 0 1px 2px rgba(99, 99, 99, 0.3);
 }
 nav.menu ul{
@@ -34,12 +34,13 @@ nav.menu ul li>p{
     justify-content: center;
     align-items: center;
 }
+    
 main.container{
-    background-color: brown;
+    background-color: blue;
     display: flex;
-    width: 75%;
     flex-direction: row;
     gap: 96px;
+    width: 75%;
     flex-wrap:  wrap;
     justify-content: center;
     align-content: center;
@@ -79,10 +80,16 @@ footer.container{
     font-size: 12pt;
     font-family: 'Roboto', sans-serif;
 }
-footer {
-    width: 100%;
-    height: 48px;     
+footer.container {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    height: 96px;   
+    width: 100%;  
+       background-color: brown;
 }
+
 
 
 /*Responsive code*/
