@@ -34,6 +34,7 @@ nav.menu ul li > .item {
 }
 .content{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }  
@@ -47,10 +48,10 @@ main.container{
     align-content: center;
     align-items: center;
 }
-.item{
+main.container > .item{
     flex-basis: 25%;
     display: inline-block;
-    
+   
 }
 main.container > .item:nth-child(2){
     flex-grow: 2;
@@ -64,10 +65,27 @@ footer.container{
     overflow: hidden;
 }
 
+main.gallery{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-wrap:  wrap;
+    flex-direction: row;
+}
+
+main.gallery > .gallery{
+    
+   
+}
+
+
 #header {
     font-family: 'Roboto', sans-serif;
     font-size: 36pt;
     letter-spacing:4px
+}
+#avatar {
+    border-radius: 1%;
 }
 #divider {
     border-top: 1px solid #9999;
@@ -100,13 +118,7 @@ footer.container{
   }
   
 
-footer.container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    align-content: center;
-    flex-direction: row;
-}
+
 /*Responsive code*/
 @media only screen and (max-width: 768px) {
 
