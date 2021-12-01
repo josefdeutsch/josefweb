@@ -36,10 +36,8 @@ nav.menu ul li > .item {
     display: flex;
     justify-content: center;
     align-items: center;
-}
-    
+}  
 main.container{
-
     display: flex;
     flex-direction: row;
     gap: 96px;
@@ -52,6 +50,7 @@ main.container{
 .item{
     flex-basis: 25%;
     display: inline-block;
+    
 }
 main.container > .item:nth-child(2){
     flex-grow: 2;
@@ -79,10 +78,28 @@ footer.container{
     letter-spacing:2px
 }
 #readmore{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
     font-size: 12pt;
     font-family: 'Roboto-Thin', sans-serif;
     align-self: flex-end;
 }
+#collapsible {
+    font-family: 'Roboto-Light', sans-serif;
+    align-self: flex-end;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    width: 100%;
+    border: thin;
+    text-align: left;
+    outline: none;
+    font-size: 12pt;
+    margin-left: -6px;
+  }
+  
+
 footer.container {
     display: flex;
     justify-content: center;
@@ -90,11 +107,6 @@ footer.container {
     align-content: center;
     flex-direction: row;
 }
-
-    
-
-
-
 /*Responsive code*/
 @media only screen and (max-width: 768px) {
 
