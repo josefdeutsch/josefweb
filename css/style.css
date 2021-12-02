@@ -79,40 +79,32 @@ main.gallery{
     flex-direction: row;
 }
 
-main.gallery > .galleryCard{
+.galleryCard{
+    width: 192px;
     height: 192px;
-    width: 192px;
     display: flex;
-    flex-direction: column;
+    flex-flow: column wrap;
+  
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .3);
+    flex-grow: 2;
 }
-
-.section{
-    height: 64px;
-    width: 192px;
-    background-color: burlywood;
+.cardRow{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
 }
-.identifier{
-    display: flex;
-    flex-direction: column;
-    font-family: 'Roboto-Thin', sans-serif;
-    font-size: 8pt;
-    margin: 12px 12px 12px 12px;
-}
-
 #name{
     font-size: 10pt;
     font-family: 'Roboto', sans-serif;
+    margin: .4rem 0;
+   
 }
-
-#schema{
-
+#scheme{
+    font-size: 7pt;
+    font-family: 'Roboto-Thin', sans-serif;
+    margin: .4rem 0;
 }
-
-
 #header {
     font-family: 'Roboto', sans-serif;
     font-size: 36pt;
