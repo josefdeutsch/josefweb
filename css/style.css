@@ -68,23 +68,20 @@ footer.container{
     align-items: center;
     overflow: hidden;
 }
-
 main.gallery{
     display: flex;
     justify-content: center;
     align-items: center;
-    row-gap: 5px;
-    column-gap: 9px;
+    row-gap: 8px;
+    column-gap: 8px;
     flex-wrap:  wrap;
     flex-direction: row;
 }
-
 .galleryCard{
-    width: 192px;
-    height: 192px;
+    max-width: 192px;
+    max-height: 192px;
     display: flex;
     flex-flow: column wrap;
-  
     box-shadow: 0 2px 4px rgba(0, 0, 0, .3);
     flex-grow: 2;
 }
@@ -97,13 +94,19 @@ main.gallery{
 #name{
     font-size: 10pt;
     font-family: 'Roboto', sans-serif;
-    margin: .4rem 0;
-   
+    margin: .4rem 0;  
 }
 #scheme{
     font-size: 7pt;
     font-family: 'Roboto-Thin', sans-serif;
     margin: .4rem 0;
+}
+#picture{
+    width: 192px;
+    height: 128px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    object-fit: cover;
 }
 #header {
     font-family: 'Roboto', sans-serif;
@@ -163,11 +166,13 @@ main.gallery{
     }
 
     main.gallery{
-        row-gap: 5px;
-        column-gap: 9px;
+        row-gap: 12px;
+        column-gap: 12px;
         padding-top: 24px;
         padding-bottom: 24px;
     }
+
+   
 }
 
 
