@@ -170,7 +170,11 @@ main.gallery{
         padding-bottom: 24px;
     }
    #avatar{
-    
+    width: 480px;
+    height: 480px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    object-fit: cover;
    }
 
    
