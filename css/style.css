@@ -19,8 +19,13 @@ body > main.container:nth-child(2){
     align-items: center;
 }
 body > main.gallery:nth-child(3){
-    align-items: center;
+    display: flex;
     justify-content: center;
+    align-items: center;
+    row-gap: 8px;
+    column-gap: 8px;
+    flex-wrap:  wrap;
+    flex-direction: row;
 }
 
 nav.menu{
@@ -67,15 +72,7 @@ footer.container{
     align-items: center;
     overflow: hidden;
 }
-main.gallery{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    row-gap: 8px;
-    column-gap: 8px;
-    flex-wrap:  wrap;
-    flex-direction: row;
-}
+
 .galleryCard{
     max-width: 192px;
     max-height: 192px;
@@ -145,40 +142,106 @@ main.gallery{
     margin-left: -6px;
   }
   
-
-
-/*Responsive code*/
-@media only screen and (max-width: 768px) {
-
-     main.container{
-        gap: 36px;
-        flex-basis: 50%;
-        padding-top: 48px;
-        padding-bottom: 48px;
-    }
+@media only screen and (min-width : 320px) {
+    
+   
 
     main.container > .item:nth-child(2){
         order: 1;
+        
     }
     main.container > .item:nth-child(1){
         order: 2;
     }
-    main.gallery{
-        row-gap: 12px;
-        column-gap: 12px;
-        padding-top: 24px;
-        padding-bottom: 24px;
-    }
-   #avatar{
-    width: 480px;
-    height: 480px;
-    background-position: center center;
-    background-repeat: no-repeat;
-    object-fit: cover;
-   }
 
+    .item > img{
+            resize: both;
+            width: 320px;
+            height: auto;
+            object-fit: cover;
+    }
+    
    
 }
+
+/* Extra Small Devices, Phones */ 
+@media only screen and (min-width : 480px) {
+    
+
+    main.container > .item:nth-child(2){
+        order: 1;
+        
+    }
+    main.container > .item:nth-child(1){
+        order: 2;
+    }
+
+    .item > img{
+            resize: both;
+            width: 480px;
+            height: auto;
+            object-fit: cover;
+    }
+    
+}
+
+/* Small Devices, Tablets */
+@media only screen and (min-width : 768px) {
+    
+    main.container > .item:nth-child(2){
+        order: 2;
+        
+    }
+    main.container > .item:nth-child(1){
+        order: 1;
+    }
+
+    .item > img{
+        resize: both;
+        width: 320px;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (min-width : 992px) {
+  
+    main.container > .item:nth-child(2){
+        order: 2;
+        
+    }
+    main.container > .item:nth-child(1){
+        order: 1;
+    }
+
+    .item > img{
+        resize: both;
+        width: 320px;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
+/* Large Devices, Wide Screens */
+@media only screen and (min-width : 1200px) {
+   
+    main.container > .item:nth-child(2){
+        order: 2;
+        
+    }
+    main.container > .item:nth-child(1){
+        order: 1;
+    }
+
+    .item > img{
+        resize: both;
+        width: 320px;
+        height: auto;
+        object-fit: cover;
+    }
+}
+
 
 
 
