@@ -7,59 +7,152 @@
     <meta name="author" content="Joseph">
     <meta name="description" content="Joseph">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/custom.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="/favicon.ico" type="image/x-icon" rel="icon" />
+
 </head>
 
 <body>
-    <header class="header">
-        <nav class="menu">
-            <ul>
-                <li>
-                    <img src="../svg/Logo.svg" width="48px" height="48px">
-                </li>
-            </ul>
-            <ul>
-                <li>
-                    <div class="item">
-                        <p>Project</p>
-                        <p>Contact</p>
-                    </div>
-                </li>
-            </ul>
-        </nav>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-light" style="box-shadow: 0 1px 2px rgb(99 99 99 / 30%)">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="/svg/Logo.svg" alt="Josef" style="height: 24px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse justify-content-end" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/gallery">Project</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav> 
     </header>
-        <main class="container">
 
-            <div class="item">
-                <img src="../png/Placeholder.png" 
-                        id="avatar"
-                        sizes="(min-width: 768px) 50vw, 100vw">
+    <main class=
+    "vh-100 
+    d-flex 
+    justify-content-center">
+
+        <div class=
+        "d-flex 
+        align-items-start 
+        align-items-sm-start 
+        align-items-md-center
+        align-items-lg-center 
+        align-items-xl-center 
+        flex-column 
+        flex-xs-column 
+        flex-sm-column 
+        flex-md-row
+        flex-lg-row 
+        flex-xl-row">
+            
+        <div class=
+        "">
+            <picture class="">
+                <source media="(min-width: 1200px)" srcset="/images/md.png">
+                <source  media="(min-width: 992px)" srcset="/images/md.png">
+                <source  media="(min-width: 768px)" srcset="/images/md.png">
+                <source  media="(min-width: 576px)" srcset="/images/sm.png">
+                <source  media="(max-width: 576px)" srcset="/images/sm.png">
+                <img src="/images/default.png" alt="avatar" class="img-fluid">
+              </picture>
+        </div>
+                
+            <div class=
+            "container 
+            container-sm 
+            container-md 
+            container-lg 
+            container-xl"
+
+                style="
+                margin-left:  0;
+                margin-right: 0;
+                padding-left:  0;
+                padding-right:  0;"
+                >
+                
+                    <div class=
+                    "col pt-3 
+                    col pt-sm-3 
+                    col pt-md-0 
+                    col pt-lg-0
+                    col pt-xl-0 
+                    
+                    row pt-xs-0 
+                    row pt-sm-0 
+                    row pt-md-0
+                    row pt-lg-0
+                    row pt-xl-0
+                    " 
+                    style="max-width: 740px;">
+                
+
+                        <div class=
+                        "
+                        mx-0
+                        mx-sm-2
+                        mx-md-2
+                        mx-lg-2
+                        mx-xl-2
+                        ">
+
+                            <h1 id="header">Joseph Deutsch</h5>
+
+                            <hr id="divider">
+
+                            <p id="article">    
+                                Lorem ipsum dolor sit amet, 
+                                consetetur sadipscing elitr, 
+                                ed diam nonumy eirmod tempor 
+                                invidunt ut labore.</p>   
+                                    
+                            <button class="collapsible" id="collapsible">READ MORE</button>
+                                
+                                <div class="readmore" id="readmore">
+                                    <p>
+                                        Lorem ipsum dolor sit amet, 
+                                        consetetur sadipscing elitr, 
+                                        sed diam nonumy eirmod tempor 
+                                        invidunt ut labore et dolore 
+                                        magna aliquyam erat, sed diam voluptua. 
+                                        At vero eos et accusam et justo duo 
+                                        dolores et ea rebum. Stet clita kasd gubergren, 
+                                        no sea takimata sanctus est Lorem ipsum dolor sit amet.
+                                        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, 
+                                        sed diam nonumy eirmod tempor invidunt ut 
+                                        labore et dolore magna aliquyam erat, 
+                                        sed diam voluptua. At vero eos et accusam 
+                                        et justo duo dolores et ea rebum. Stet clita kasd 
+                                        gubergren, no sea takimata sanctus est Lorem ipsum
+                                        dolor sit amet. Lorem ipsum dolor sit amet, 
+                                        consetetur sadipscing elitr, sed diam</p>
+                                </div>
+                            </div>
+                    </div>   
             </div>
 
-            <div class="item">
-                    <h1 id="header">Joseph Deutsch</h5>
-                        <hr id="divider">
-                        <p id="article">The ideal digital artwork is the vision of an idea that magically drives me
-                            every day.</p>
-                        <button class="collapsible" id="collapsible">READ MORE</button>
-                        <div class="readmore" id="readmore">
-                            <p>At the beginning of 2010 the young Joseph D. was working as a photographer in Vienna, but
-                                that wasn't good enough for him. He wanted to become a painter & sculptor and study fine
-                                arts, but failed several times at the university entrance exams and decided to go his
-                                own way. In a market dominated by status and money and without training or craft, he had
-                                to rely on his intuition. How should it go on now? His gut told him that it was possible
-                                that digital art could one day prevail. Then, under free conditions, the perfect
-                                environment would surely arise to create the ideal work of art.
-                            </p>
-                        </div>
-            </div>
-           
+        </div>
+                
+    </div>
+         
+    </div>
 
-        </main>
-        
+    </main>
 
-    
+
     <script>
 
         var coll = document.getElementsByClassName("collapsible");
