@@ -1,3 +1,115 @@
+
+@media (max-width: 576px) and (orientation : landscape){ 
+   
+    .flex-column {
+        flex-direction: row !important;
+    }
+    .align-items-sm-start {
+        align-items: center !important;
+      }
+    main.d-flex { 
+        padding-bottom: 54px;
+    }
+ }
+
+@media (min-width: 576px) and (orientation : landscape){  
+    
+    .flex-sm-column {
+        flex-direction: row !important;
+    }
+    .align-items-sm-start {
+        align-items: center !important;
+      }
+      main.d-flex  { 
+        padding-bottom: 54px;
+    }
+}
+
+@media (min-width: 768px) and (orientation : landscape){ 
+   
+    .flex-md-column {
+        flex-direction: row !important;
+    }
+    .align-items-md-start {
+        align-items: center !important;
+      }
+      main.d-flex  { 
+        padding-bottom: 54px;
+    }
+
+} 
+@media (min-width: 992px) and (orientation : landscape){  
+    .main.d-flex  { 
+        padding-bottom: 54px;
+    }
+
+}
+
+@media (min-width: 1200px) and (orientation : landscape){  
+    .main.d-flex  { 
+        padding-bottom: 54px;
+    }
+}
+
+@media (min-width: 1400px) and (orientation : landscape){ 
+    .main.d-flex  { 
+        padding-bottom: 54px;
+    }
+ }
+
+
+
+
+@media (max-width: 576px) and (orientation : portrait){ 
+   
+    .flex-column {
+        flex-direction: column !important;
+    }
+    .align-items-sm-start {
+        align-items: flex-start !important;
+      }
+ }
+
+@media (min-width: 576px) and (orientation : portrait){  
+    
+    .flex-sm-column {
+        flex-direction: column !important;
+      }
+      .align-items-sm-start {
+        align-items: flex-start !important;
+      }
+}
+
+@media (min-width: 768px) and (orientation : portrait){ 
+
+    .flex-md-column {
+        flex-direction: column !important;
+      }
+      .align-items-md-start {
+        align-items: flex-start !important;
+      }
+} 
+
+@media (min-width: 992px) and (orientation : portrait){  }
+
+@media (min-width: 1200px) and (orientation : portrait){  }
+
+@media (min-width: 1400px) and (orientation : portrait){  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #header {
     font-family: 'Roboto', sans-serif;
     font-size: 36pt;

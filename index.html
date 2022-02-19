@@ -42,7 +42,7 @@
     <main class=
     "vh-100 
     d-flex 
-    justify-content-center">
+    justify-content-center" >
 
         <div class=
         "d-flex 
@@ -61,11 +61,18 @@
         <div class=
         "">
             <picture class="">
-                <source media="(min-width: 1200px)" srcset="/images/md.png">
-                <source  media="(min-width: 992px)" srcset="/images/md.png">
-                <source  media="(min-width: 768px)" srcset="/images/md.png">
-                <source  media="(min-width: 576px)" srcset="/images/sm.png">
-                <source  media="(max-width: 576px)" srcset="/images/sm.png">
+                <source  media="(orientation: portrait) and (min-width: 1200px)" srcset="/images/md.png">
+                <source  media="(orientation: portrait) and (min-width: 992px)"  srcset="/images/md.png">
+                <source  media="(orientation: portrait) and (min-width: 768px)"  srcset="/images/mdp.png">
+                <source  media="(orientation: portrait) and (min-width: 576px)"  srcset="/images/sm.png">
+                <source  media="(orientation: portrait) and (max-width: 576px)"  srcset="/images/sm.png">
+                
+                <source  media="(orientation: landscape) and (min-width: 1200px)" srcset="/images/md.png">
+                <source  media="(orientation: landscape) and (min-width: 992px)"  srcset="/images/md.png">
+                <source  media="(orientation: landscape) and (min-width: 768px)"  srcset="/images/sml.png">
+                <source  media="(orientation: landscape) and (min-width: 576px)"  srcset="/images/sml.png">
+                <source  media="(orientation: landscape) and (max-width: 576px)"  srcset="/images/sml.png">
+                
                 <img src="/images/default.png" alt="avatar" class="img-fluid">
               </picture>
         </div>
@@ -87,15 +94,9 @@
                     <div class=
                     "col pt-3 
                     col pt-sm-3 
-                    col pt-md-0 
+                    col pt-md-3 
                     col pt-lg-0
                     col pt-xl-0 
-                    
-                    row pt-xs-0 
-                    row pt-sm-0 
-                    row pt-md-0
-                    row pt-lg-0
-                    row pt-xl-0
                     " 
                     style="max-width: 740px;">
                 
